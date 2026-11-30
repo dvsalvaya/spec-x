@@ -1,0 +1,17 @@
+# Tarefas — <título da especificação>
+
+## <Fase ou incremento>
+
+- [ ] **T01 · <entrega verificável>** — RF-01 / AC-01. Depende de <IDs ou nenhuma>. Em <componente>, testar <cenário e resultado esperado>. Concluída quando <evidência verificável>.
+- [ ] **T02 · <entrega seguinte>** — <RF / AC, dependências, componente, teste e condição de conclusão>.
+
+## Integração e regressão
+
+- <Tarefas que podem avançar juntas após quais pré-requisitos. Aponte arquivos compartilhados que exigem integração em sequência.>
+- <Ponto de integração, comportamento anterior a preservar, verificação e resultado esperado.>
+
+## Definition of Done
+
+- [ ] Cada critério de aceite tem evidência de verificação.
+- [ ] Regressões aplicáveis foram executadas e os resultados registrados.
+- [ ] Atualizar a linha da Spec no roadmap com a conclusão e sua data após verificar o último critério de aceite.
