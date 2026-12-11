@@ -6,6 +6,8 @@
 
 <Quem precisa da mudança, comportamento esperado, restrições e exclusões.>
 
+<Para um projeto novo, descreva o percurso essencial da primeira entrega e o que fica para depois. Em hackathon, inclua o objetivo da demonstração e o prazo conhecido.>
+
 ## Requisitos e aceite
 
 | Requisito | Fluxo e regra | Alternativa relevante | Critério verificável |
