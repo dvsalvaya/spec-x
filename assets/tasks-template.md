@@ -12,6 +12,8 @@
 - <Tarefas que podem avançar juntas após quais pré-requisitos. Aponte arquivos compartilhados que exigem integração em sequência.>
 - <Ponto de integração, comportamento anterior a preservar, verificação e resultado esperado.>
 
+Ao verificar tarefas ou encontrar um bloqueio, atualize o estado e a contagem da entrega no roadmap compartilhado.
+
 ## Definition of Done
 
 - [ ] Cada critério de aceite tem evidência de verificação.

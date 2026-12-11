@@ -26,6 +26,21 @@ Para começar do zero em um hackathon:
 
 > Use $spec-x para planejar nosso MVP a partir do PRD. Já escolhemos PWA e Supabase. Recorte o fluxo que precisamos demonstrar, planeje como rodá-lo localmente e divida a implementação em tarefas com dificuldade e modelos sugeridos.
 
-A skill consulta o código e a documentação, levanta as decisões necessárias e entrega `spec.md`, `plan.md` e `tasks.md`, ou os equivalentes adotados pelo projeto. A implementação aguarda autorização explícita.
+Para um sistema novo, a skill entrevista o usuário e aguarda as respostas. Com o escopo definido, escreve um roadmap geral e detalha cada entrega combinada. Exemplo de estrutura:
+
+```text
+specs/
+  roadmap.md
+  catalogo/
+    spec.md
+    plan.md
+    task.md
+  pedidos/
+    spec.md
+    plan.md
+    task.md
+```
+
+Em projetos existentes, a skill consulta o código e a documentação, levanta as decisões necessárias e entrega `spec.md`, `plan.md` e `tasks.md`, ou os equivalentes adotados pelo projeto. A implementação aguarda autorização explícita.
 
 Consulte o [fluxo completo](SKILL.md) e os [modelos de documentos](assets/).
