@@ -1,6 +1,6 @@
 ---
 name: spec-x
-description: Planeja uma feature, mudança ou nova fase com Spec-Driven Development. Use para pedidos de spec-x, especificação ou planejamento técnico com spec.md, plan.md e tasks.md. Audita o projeto, resolve decisões de produto e entrega documentação para revisão antes da implementação.
+description: Planeja um projeto do zero, MVP de hackathon, feature ou nova fase com Spec-Driven Development. Use para pedidos de spec-x, especificação ou planejamento técnico com spec.md, plan.md e tasks.md. Audita o projeto, resolve decisões de produto e entrega documentação para revisão antes da implementação.
 ---
 
 # spec-x
@@ -13,6 +13,15 @@ Entregue uma especificação que outra pessoa consiga implementar e verificar. A
 - Leia as instruções aplicáveis, os documentos de produto e arquitetura e uma especificação comparável, quando existir. Use o estado atual da árvore, incluindo trabalho em andamento relevante. Se código e documentação divergirem, cite a evidência e explique qual conclusão depende de confirmação.
 - Siga a mudança pelos pontos de entrada, consumidores e testes relevantes ao projeto. Em um projeto novo, use o briefing como ponto de partida e identifique o que ainda será criado. Registre caminhos reais e identifique arquivos novos como propostas.
 - Para decisões que dependam de versões, cotas, preços ou políticas externas, consulte a documentação oficial vigente. Registre link, data, limite aplicável e efeito sobre o requisito. Se a viabilidade continuar incerta, indique como verificá-la antes da implementação afetada.
+
+### Quando o projeto começa do zero
+
+Use este caminho quando o pedido for iniciar um produto e só houver briefing, PRD ou esqueleto técnico. Em uma base existente, use o fluxo de mudança acima. Reaproveite decisões já documentadas, inclusive stack, prazo e equipe.
+
+1. Defina com base no briefing quem vai usar o produto, qual problema precisa resolver e qual percurso completo precisa funcionar na primeira entrega. No hackathon, registre o tempo disponível e o que a equipe precisa demonstrar. Pergunte por lacunas que alterem o recorte.
+2. Especifique o menor percurso demonstrável de ponta a ponta. Separe o essencial do que pode esperar. Se forem necessárias várias Specs, detalhe a primeira e registre as próximas como candidatas no plano, com suas dependências.
+3. No plano, identifique a stack escolhida e o motivo, os componentes a criar e seus contratos. Inclua somente a preparação necessária para rodar o primeiro percurso a partir de um checkout limpo. Identifique integrações reais e simuladas e quando a simulação atende ao aceite.
+4. Ordene as tarefas para chegar cedo a uma versão executável do percurso. Termine com um roteiro reproduzível de demonstração: pré-condições, dados de exemplo, ações e resultado observável. Planeje a criação dos arquivos e da aplicação na etapa de implementação.
 
 ## 2. Entreviste para decidir
 
@@ -31,6 +40,19 @@ Adote o idioma, o diretório de documentação, os nomes de arquivos e os modelo
 - [spec.md](assets/spec-template.md) descreve o problema, quem usa a funcionalidade, escopo, requisitos, regras e aceite observável. Para cada fluxo relevante, descreva a alternativa ou falha que muda o resultado para a pessoa.
 - [plan.md](assets/plan-template.md) liga achados da auditoria à arquitetura proposta, componentes impactados, dependências e verificações. Para operações que cruzam fronteiras de persistência ou serviços, defina o que fica durável, como retomar após interrupção e em que momento é correto anunciar sucesso.
 - [tasks.md](assets/tasks-template.md) organiza pequenas entregas por dependência. Cada tarefa indica requisito e aceite, componente, teste e condição de conclusão. Marque paralelismo quando pré-requisitos e arquivos compartilhados permitirem. Com TDD, planeje teste que falha pelo comportamento esperado (RED), alteração mínima (GREEN) e refatoração com a suíte verde; mantenha o teste junto da tarefa correspondente.
+
+### Classifique cada tarefa em `tasks.md`
+
+Inclua em toda tarefa executável uma dificuldade e os modelos sugeridos da faixa, inclusive com um template próprio do projeto. Use a incerteza técnica, o acoplamento e o risco de erro para classificar. Quantidade de linhas ou tempo estimado, isoladamente, dizem pouco sobre a dificuldade.
+
+| Dificuldade | Quando usar | Modelos sugeridos |
+|---|---|---|
+| simples | Mudança local com padrão conhecido e verificação direta. | Haiku |
+| média | Implementação delimitada com contrato conhecido e alguns casos de borda. | Terra, Sonnet |
+| difícil | Exige conciliar regras ou componentes com falhas relevantes e verificar a consistência entre eles. | Sol, Opus |
+| complexa | Decisões interdependentes ainda precisam ser resolvidas juntas para demonstrar o resultado. | Fable, Astra |
+
+Antes de manter uma tarefa complexa, tente isolar a decisão incerta, definir o contrato e separar as entregas verificáveis. Substitua a tarefa original pelas menores, reclassifique cada uma e atualize IDs, dependências e cobertura de aceite. Por exemplo, “implementar pedidos” pode virar “validar os dados de entrada”, “registrar um pedido” e “exibir a confirmação após o registro”. Se a divisão perder uma propriedade que só pode ser validada em conjunto, explique qual é essa propriedade e por que uma tarefa de integração separada seria insuficiente. Reserve a faixa complexa para esse caso. Os nomes dos modelos servem para orientar quem distribuirá o trabalho.
 
 ## 5. Mantenha o roadmap de Specs
 

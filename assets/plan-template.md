@@ -6,6 +6,8 @@
 |---|---|---|
 | <caminho e comportamento atual> | <consumidor ou dado afetado> | <mudança proposta> |
 
+<Para projeto novo, use o briefing ou PRD como evidência. Identifique a stack e o motivo das escolhas, o preparo para execução local e as integrações reais ou simuladas.>
+
 ## Componentes e dependências
 
 - <Arquivos existentes e novos, responsabilidades e contratos.>
@@ -19,6 +21,8 @@
 
 1. <Incremento, dependência e ponto de integração.>
 2. <Verificação de aceite e regressão pelo ponto de entrada real.>
+
+<Para projeto novo, inclua o roteiro de demonstração com dados iniciais, ações e resultado observável.>
 
 ## Riscos e premissas
 
